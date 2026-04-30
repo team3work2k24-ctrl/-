@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7-dən 17-yə vətənpərvər! - Layihə</title>
+    <style>
+        :root {
+            --primary-color: #1a4d8c;
+            --secondary-color: #e31837;
+            --accent-color: #009ca6;
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #0d2e56);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+
+        .doc-info {
+            background: white;
+            padding: 1.5rem;
+            border-left: 5px solid var(--secondary-color);
+            border-radius: 5px;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        h2 { color: var(--primary-color); margin: 2rem 0 1.5rem; text-align: center; }
+
+        /* Таблица */
+        .table-responsive {
+            overflow-x: auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        table { width: 100%; border-collapse: collapse; }
+        th, td { padding: 1rem; text-align: left; border-bottom: 1px solid #eee; }
+        th { background-color: var(--primary-color); color: white; }
+
+        /* Секция с картинками */
+        .grid-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content { padding: 1.5rem; }
+        .card-content h3 { color: var(--primary-color); margin-bottom: 0.5rem; }
+
+        .tag {
+            display: inline-block;
+            background: #eef2f5;
+            color: var(--primary-color);
+            padding: 0.3rem 0.7rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin: 0.2rem;
+            font-weight: bold;
+        }
+
+        .social-box {
+            background: var(--accent-color);
+            color: white;
+            text-align: center;
+            padding: 3rem;
+            border-radius: 12px;
+            margin-top: 3rem;
+        }
+
+        .hashtag {
+            font-size: 1.8rem;
+            font-weight: bold;
+            display: block;
+            margin: 10px 0;
+        }
+
+        footer { text-align: center; padding: 2rem; color: #777; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>"7-DƏN 17-YƏ VƏTƏNPƏRVƏR!"</h1>
+        <p>Tədbirlər Planı və Rəqəmsal Layihələr</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="doc-info">
+            <p><strong>Sənəd:</strong> Bakı Şəhəri üzrə Təhsil İdarəsinin 14.06.2026-cı il tarixli əmri ilə təsdiq edilmişdir.</p>
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Görüləcək işlər</th>
+                        <th>İcraçılar</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Azərbaycanın dövlət rəmzləri, tarixi və coğrafiyası ilə bağlı müzakirələr, debatlar və seminarlar</td>
+                        <td>Məktəb kollektivi</td>
+                    </tr>
+                    <tr>
+                        <td>Zəfər Günü və Anım Günü ilə bağlı vebinarlar, sərgilər və ekskursiyalar</td>
+                        <td>Təhsil müəssisələri</td>
+                    </tr>
+                    <tr>
+                        <td>Sosial şəbəkələrdə məlumatların paylaşılması və rəqəmsal resursların hazırlanması</td>
+                        <td>Məktəb rəhbərliyi</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2>Layihənin Əsas İstiqamətləri</h2>
+        
+        <div class="grid-section">
+            
+            <!-- Карточка 1: Армия -->
+            <div class="card">
+                <img src="https://mod.gov.az/images/news/7c4f4b9347898858e92f7f02d0800d1e.jpg" alt="Azərbaycan Ordusu">
+                <div class="card-content">
+                    <h3>Zəfər Yolu</h3>
+                    <p>Ordumuzun qəhrəmanlığına və Vətən müharibəsinə həsr olunmuş tədbirlər.</p>
+                    <span class="tag">#ZəfərGünü</span>
+                    <span class="tag">#AzərbaycanOrdusu</span>
+                </div>
+            </div>
+
+            <!-- Карточка 2: Творчество -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=500&q=80" alt="Yaradıcılıq">
+                <div class="card-content">
+                    <h3>Yaradıcılıq İşləri</h3>
+                    <p>Rəsm, şeir, məqalə və multimedia resurslarının şagirdlər tərəfindən hazırlanması.</p>
+                    <span class="tag">#Rəsm</span>
+                    <span class="tag">#MənimVətənim</span>
+                </div>
+            </div>
+
+            <!-- Карточка 3: Цифровые проекты (подчеркнуто красным) -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=500&q=80" alt="Rəqəmsal">
+                <div class="card-content">
+                    <h3>Rəqəmsal Resurslar</h3>
+                    <p>Rəqəmsal posterlər, animasiyalı infoqrafikalar və qısa slayd təqdimatlar.</p>
+                    <span class="tag">#Infoqrafika</span>
+                    <span class="tag">#Slaydlar</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="social-box">
+            <h2>SOSİAL ŞƏBƏKƏLƏRDƏ PAYLAŞIN</h2>
+            <span class="hashtag">#7dən17yəVətənpərvər</span>
+            <span class="hashtag">#VətənimiziTanıdaq</span>
+            <p>Məlumatların rəsmi həştəqlərlə paylaşılması vacibdir.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Bakı Şəhəri üzrə Təhsil İdarəsi</p>
+    </footer>
+
+</body>
+</html>
